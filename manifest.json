@@ -1,0 +1,9 @@
+{
+  "format": "openssl-aes-256-cbc-pbkdf2-600000-base64-parts",
+  "parts": 114,
+  "encrypted_bytes": 2419088,
+  "original_bytes": 2419065,
+  "original_sha256": "ea955313ee8f8f67bf0c67b000e465f142fe0a7079e63d9809509622a0802782",
+  "encrypted_sha256": "ba8066d2afd4807c130e18ce741a5af8d98845135afde804cead0695eb1b6b96",
+  "decrypt": "cat part*.txt | base64 -d > project.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.enc -out Booboink_Body_HTML_0_lau0.html -pass pass:[PASSWORD]"
+}
